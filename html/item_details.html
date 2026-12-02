@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Item Details</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/item_details.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar_logo">
+            <a href="index.html">
+                <img src="../images/campus-connect-logo.svg" alt="Campus Connect - Lost &amp; Found">
+            </a>
+        </div>
+        <div class="navbar_links">
+            <a href="index.html">Home</a>
+            <a href="found_items.html">Found Items</a>
+            <a href="lost_items.html">Lost Items</a>
+            <a href="report_lost.html">Report Lost</a>
+            <a href="report_found.html">Report Found</a>
+        </div>
+    </nav>
+    <main class="details_page">
+        <a class="back_link" href="browse.html">← Browse all items</a>
+        <p class="details_message" data-details-message role="status"></p>
+        <div class="details_content" data-item-details></div>
+    </main>
+    <script src="../js/items.js"></script>
+    <script src="../js/details.js"></script>
+    <script src="../js/theme.js"></script>
+</body>
+</html>

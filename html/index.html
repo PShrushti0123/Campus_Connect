@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Connect | Lost &amp; Found</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar_logo">
+            <a href="index.html">
+                <img src="../images/campus-connect-logo.svg" alt="Campus Connect - Lost &amp; Found">
+            </a>
+        </div>
+        <div class="navbar_links">
+            <a href="index.html">Home</a>
+            <a href="found_items.html">Found Items</a>
+            <a href="lost_items.html">Lost Items</a>
+            <a href="report_lost.html">Report Lost</a>
+            <a href="report_found.html">Report Found</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="home_hero">
+            <div class="home_hero_content">
+                <p class="home_eyebrow">A LITTLE HELP GOES A LONG WAY</p>
+                <h1>Lost something?<br><span>Let’s bring it home.</span></h1>
+                <p class="home_hero_description">
+                    A kinder, easier way for our campus community to find lost belongings and return what they find.
+                </p>
+                <div class="home_hero_actions">
+                    <a class="home_primary_action" href="browse.html">Browse items <span aria-hidden="true">→</span></a>
+                    <a class="home_secondary_action" href="report_found.html">I found something</a>
+                </div>
+                <p class="home_trust_note"><span aria-hidden="true">✦</span> Made for our campus community</p>
+            </div>
+            <div class="home_hero_visual" aria-hidden="true">
+                <div class="home_visual_glow"></div>
+                <div class="home_visual_item home_visual_backpack">🎒</div>
+                <div class="home_visual_item home_visual_keys">🔑</div>
+                <div class="home_visual_note">
+                    <span class="home_note_icon">✓</span>
+                    <span><strong>Good things happen</strong><small>when we look out for each other</small></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Items -->
+    <section class="recent_section">
+
+        <div class="section_heading">
+            <h2>Recently Reported Items</h2>
+
+            <p>
+                Take a look at items recently reported on campus.
+            </p>
+        </div>
+
+        <div class="items_container" data-recent-items></div>
+
+    </section>
+
+
+    <!-- How It Works -->
+    <section class="how_section" id="how-it-works">
+
+        <div class="section_heading">
+            <h2>How It Works</h2>
+
+            <p>Find and return belongings in three simple steps.</p>
+        </div>
+
+        <div class="steps_container">
+
+            <div class="step_card">
+                <div class="step_icon">📝</div>
+
+                <h3>Report an Item</h3>
+
+                <p>
+                    Report an item you have lost or found on campus.
+                </p>
+            </div>
+
+
+            <div class="step_card">
+                <div class="step_icon">🔎</div>
+
+                <h3>Search Items</h3>
+
+                <p>
+                    Browse reported items and look for your belongings.
+                </p>
+            </div>
+
+
+            <div class="step_card">
+                <div class="step_icon">🤝</div>
+
+                <h3>Get Reunited</h3>
+
+                <p>
+                    Connect with the owner and return the item.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <h3>Campus Connect</h3>
+
+        <p>
+            Helping our campus community find what matters.
+        </p>
+
+        <p>© 2026 Campus Connect</p>
+
+    </footer>
+
+  <script src="../js/items.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/theme.js"></script>
+</body>
+</html>

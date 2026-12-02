@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse</title>
+     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/browse.css">
+
+</head>
+<body data-item-type="all">
+    <nav class="navbar">
+        <div class="navbar_logo">
+            <a href="index.html">
+                <img src="../images/campus-connect-logo.svg" alt="Campus Connect - Lost &amp; Found">
+            </a>
+        </div>
+        <div class="navbar_links">
+            <a href="index.html">Home</a>
+            <a href="found_items.html">Found Items</a>
+            <a href="lost_items.html">Lost Items</a>
+            <a href="report_lost.html">Report Lost</a>
+            <a href="report_found.html">Report Found</a>
+        </div>
+    </nav>
+    <main class="browse_page">
+        <header class="browse_header">
+            <p class="page_tag">CAMPUS CONNECT</p>
+            <h1>Browse Items</h1>
+            <p>Search reports from students and find your belongings.</p>
+        </header>
+
+        <section class="browse_section" aria-label="Browse reported items">
+            <div class="browse_search">
+                <input type="search" id="searchInput" placeholder="Search by item, location, or description"
+                       aria-label="Search items">
+                <button id="searchBtn" type="button">Search</button>
+            </div>
+
+            <div class="browse_filters" aria-label="Filter by item type">
+                <button class="type_filter_btn active" type="button" data-type="all">All Items</button>
+                <button class="type_filter_btn" type="button" data-type="lost">Lost</button>
+                <button class="type_filter_btn" type="button" data-type="found">Found</button>
+            </div>
+
+            <div class="browse_filters" aria-label="Filter by category">
+                <button class="filter_btn active" type="button" data-category="all">All Categories</button>
+                <button class="filter_btn" type="button" data-category="electronics">Electronics</button>
+                <button class="filter_btn" type="button" data-category="accessories">Accessories</button>
+                <button class="filter_btn" type="button" data-category="books">Books</button>
+                <button class="filter_btn" type="button" data-category="other">Other</button>
+            </div>
+
+            <div class="browse_items_grid" data-item-listing></div>
+            <p id="noResults" hidden>No items match your search.</p>
+        </section>
+    </main>
+    <script src="../js/items.js"></script>
+    <script src="../js/browse.js"></script>
+    <script src="../js/theme.js"></script>
+</body>
+</html>

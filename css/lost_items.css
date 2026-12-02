@@ -1,0 +1,234 @@
+
+/* Page Heading */
+
+.lost_header {
+    background-color: #f1f3ff;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.page_tag {
+    color: #4f46e5;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.lost_header h1 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.lost_header p {
+    color: #555;
+}
+
+
+/* Lost Items Section */
+
+.lost_section {
+    padding: 50px 8%;
+}
+
+
+/* Search */
+
+.lost_search {
+    max-width: 650px;
+    margin: 0 auto 25px;
+
+    display: flex;
+    gap: 10px;
+}
+
+.lost_search input {
+    flex: 1;
+    padding: 14px;
+
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.lost_search button {
+    padding: 14px 25px;
+
+    background-color: #4f46e5;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* Category Filters */
+
+.lost_filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+
+    margin-bottom: 35px;
+}
+
+.filter_btn {
+    padding: 10px 20px;
+
+    background-color: white;
+    color: #4f46e5;
+
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.filter_btn.active {
+    background-color: #4f46e5;
+    color: white;
+}
+
+
+/* Lost Item Cards */
+
+.lost_items_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.lost_item_card {
+    border: 1px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.lost_item_image {
+    height: 160px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #eef2ff;
+    font-size: 65px;
+}
+
+.lost_item_info {
+    padding: 20px;
+}
+
+.lost_badge {
+    display: inline-block;
+
+    background-color: #fee2e2;
+    color: #b91c1c;
+
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.lost_item_info h3 {
+    margin: 15px 0;
+}
+
+.lost_item_info p {
+    color: #666;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.lost_item_info a {
+    display: inline-block;
+    margin-top: 12px;
+
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* No Results */
+
+#noResults {
+    text-align: center;
+    color: #666;
+    margin: 30px;
+}
+
+
+/* Report Lost Section */
+
+.report_lost_section {
+    background-color: #f1f3ff;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.report_lost_section h2 {
+    margin-bottom: 15px;
+}
+
+.report_lost_section p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.report_lost_section a {
+    display: inline-block;
+
+    background-color: #4f46e5;
+    color: white;
+
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #1e1b4b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.footer p {
+    margin-top: 12px;
+    color: #d1d5db;
+}
+
+
+/* Mobile Screen */
+
+@media (max-width: 800px) {
+
+    .lost_items_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .lost_items_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .lost_header h1 {
+        font-size: 32px;
+    }
+
+    .lost_search {
+        flex-direction: column;
+    }
+
+    .lost_search button {
+        width: 100%;
+    }
+
+}

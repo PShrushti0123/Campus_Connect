@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Found Items | Campus Connect</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/found_items.css">
+</head>
+
+<body data-item-type="found">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="navbar_logo">
+            <a href="index.html">
+                <img src="../images/campus-connect-logo.svg" alt="Campus Connect - Lost &amp; Found">
+            </a>
+        </div>
+
+        <div class="navbar_links">
+            <a href="index.html">Home</a>
+            <a href="found_items.html">Found Items</a>
+            <a href="lost_items.html">Lost Items</a>
+            <a href="report_lost.html">Report Lost</a>
+            <a href="report_found.html">Report Found</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Page Heading -->
+    <section class="found_header">
+
+        <p class="page_tag">CAMPUS CONNECT</p>
+
+        <h1>Found Items</h1>
+
+        <p>
+            Someone found these items on campus.
+            Is one of them yours?
+        </p>
+
+    </section>
+
+
+    <!-- Search and Filter -->
+    <section class="found_section">
+
+        <div class="found_search">
+
+            <input type="text"
+                   id="searchInput"
+                   placeholder="Search found items...">
+
+            <button id="searchBtn">Search</button>
+
+        </div>
+
+
+        <div class="found_filters">
+
+            <button class="filter_btn active" data-category="all">
+                All Items
+            </button>
+
+            <button class="filter_btn" data-category="electronics">
+                Electronics
+            </button>
+
+            <button class="filter_btn" data-category="accessories">
+                Accessories
+            </button>
+
+            <button class="filter_btn" data-category="books">
+                Books
+            </button>
+            <button class="filter_btn" data-category="other">
+                Other
+            </button>
+
+        </div>
+
+
+        <!-- Found Item Cards -->
+        <div class="found_items_grid" data-item-listing></div>
+
+
+        <p id="noResults" hidden>
+            No found items match your search.
+        </p>
+
+    </section>
+
+
+    <!-- Report Found Item -->
+    <section class="report_found_section">
+
+        <h2>Found something on campus?</h2>
+
+        <p>Help someone get their belongings back.</p>
+
+        <a href="report_found.html">Report a Found Item</a>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <h3>Campus Connect</h3>
+
+        <p>Helping our campus community find what matters.</p>
+
+        <p>© 2026 Campus Connect</p>
+
+    </footer>
+
+
+    <script src="../js/items.js"></script>
+    <script src="../js/browse.js"></script>
+    <script src="../js/theme.js"></script>
+</body>
+</html>

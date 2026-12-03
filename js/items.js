@@ -230,7 +230,9 @@
         info.appendChild(makeElement("p", "item_description", item.description));
 
         const link = makeElement("a", "", "View Details →");
-        link.href = "item_details.html?id=" + encodeURIComponent(item.id);
+        const inHtmlFolder = window.location.pathname.includes("/html/");
+        link.href = (inHtmlFolder ? "item_details.html" : "./html/item_details.html")
+            + "?id=" + encodeURIComponent(item.id);
         info.appendChild(link);
         card.appendChild(info);
         return card;

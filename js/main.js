@@ -23,7 +23,7 @@
             const location = document.createElement("p");
             location.textContent = "📍 " + item.location;
             const link = document.createElement("a");
-            link.href = "item_details.html?id=" + encodeURIComponent(item.id);
+            link.href = "./html/item_details.html?id=" + encodeURIComponent(item.id);
             link.textContent = "View Details →";
             info.append(badge, title, location, link);
             card.append(image, info);
